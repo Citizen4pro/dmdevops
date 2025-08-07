@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - Damian Michael</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+    }
+
+    header, footer {
+      background-color: #222;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 0;
+    }
+
+    nav a {
+      color: gold;
+      text-decoration: none;
+    }
+
+    nav a.active, nav a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-section {
+      max-width: 600px;
+      margin: 60px auto;
+      background: #1e1e1e;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+
+    .contact-section h2 {
+      text-align: center;
+      color: gold;
+      margin-bottom: 20px;
+    }
+
+    form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      margin-bottom: 15px;
+      background: #333;
+      color: white;
+    }
+
+    form button {
+      padding: 12px 25px;
+      background: gold;
+      color: black;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    .message {
+      margin-top: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1></h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="contact-section">
+    <h2>Contact Me</h2>
+    <form action="send.php" method="POST">
+      <label for="name">Your Name</label>
+      <input type="text" name="name" required placeholder="Enter your name" title="Your Name">
+
+      <label for="email">Your Email</label>
+      <input type="email" name="email" required placeholder="Enter your email" title="Your Email">
+
+      <label for="message">Your Message</label>
+      <textarea name="message" rows="6" required title="Your Message" placeholder="Enter your message"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; dmtechsolutions 2025</p>
+  </footer>
+</body>
+</html>
+
+<!-- no text copying -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>No Copy Website</title>
+  <style>
+    body {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+    img {
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;">
+  <!-- <h1>This content is protected</h1>
+  <p>Copying is disabled on this page.</p>
+  <img src="your-image.jpg" ondragstart="return false;" alt="Protected Image"> -->
+
+  <script>
+    document.addEventListener("contextmenu", e => e.preventDefault());
+    document.addEventListener("keydown", e => {
+      if (e.ctrlKey && ['u', 'c', 's', 'p'].includes(e.key.toLowerCase())) {
+        e.preventDefault();
+      }
+    });
+  </script>
+</body>
+</html>
+

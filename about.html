@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About - Damian Michael</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color:black;
+      color: gold;
+    }
+
+    header, footer {
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 0;
+    }
+
+    nav a {
+      color: gold;
+      text-decoration: none;
+    }
+
+    nav a.active, nav a:hover {
+      text-decoration: underline;
+    }
+
+    .about-section {
+      background: url('https://img.freepik.com/free-photo/person-wearing-high-tech-vr-glasses-while-surrounded-by-bright-blue-neon-colors_23-2151255135.jpg?ga=GA1.1.139894096.1750683892&semt=ais_hybrid&w=740') no-repeat center center;
+      background-size: cover;
+      padding: 60px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .about-card {
+      /*background: lightslategray;*/
+      background: rgba(0, 0, 0, 0.8);
+      color: white;
+      border-radius: 15px;
+      padding: 30px;
+      max-width: 1000px;
+      width: 50%;
+      display: flex;
+      gap: 30px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .about-left {
+      text-align: center;
+      flex: 1 1 250px;
+    }
+
+    .about-left img {
+      width: 220px;
+      height: auto;
+      border-radius: 12px;
+      border: 3px solid gold;
+    }
+
+    .about-left h3 {
+      margin-top: 10px;
+      color: darkgoldenrod;
+    }
+
+    .about-right {
+      flex: 2 1 400px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      white-space: normal;
+      word-wrap: break-word;
+    }
+
+    .typewriter {
+      display: inline-block;
+      border-right: 2px solid black;
+      animation: blink .75s step-end infinite;
+    }
+
+    @keyframes blink {
+      from, to { border-color: transparent }
+      50% { border-color: black }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1></h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="about-section">
+    <div class="about-card">
+      <div class="about-left">
+        <img src="https://img.freepik.com/premium-photo/man-sits-computer-with-computer-his-lap_1103290-9166.jpg?ga=GA1.1.139894096.1750683892&semt=ais_hybrid&w=740" alt="Damian Michael">
+        <h3>Damian Michael</h3>
+      </div>
+      <div class="about-right">
+        <p id="typeText" class="typewriter"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; dmtechsolutions 2025</p>
+  </footer>
+
+  <script>
+    const fullText = "I’m Damian Michael — a passionate software engineer, developer, and IT solutions architect. With over a decade of experience, I specialize in building fast, secure, and user-friendly applications that solve real-world problems.";
+    const element = document.getElementById("typeText");
+
+    let i = 0;
+    let isDeleting = false;
+
+    function loopType() {
+      if (!isDeleting) {
+        element.textContent = fullText.substring(0, i++);
+        if (i > fullText.length) {
+          isDeleting = true;
+          setTimeout(loopType, 1500);
+          return;
+        }
+      } else {
+        element.textContent = fullText.substring(0, i--);
+        if (i < 0) {
+          isDeleting = false;
+          setTimeout(loopType, 800);
+          return;
+        }
+      }
+      setTimeout(loopType, isDeleting ? 20 : 40);
+    }
+
+    loopType();
+  </script>
+</body>
+</html>
+
+<!-- no text copying -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>No Copy Website</title>
+  <style>
+    body {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+    img {
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;">
+  <!-- <h1>This content is protected</h1>
+  <p>Copying is disabled on this page.</p>
+  <img src="your-image.jpg" ondragstart="return false;" alt="Protected Image"> -->
+
+  <script>
+    document.addEventListener("contextmenu", e => e.preventDefault());
+    document.addEventListener("keydown", e => {
+      if (e.ctrlKey && ['u', 'c', 's', 'p'].includes(e.key.toLowerCase())) {
+        e.preventDefault();
+      }
+    });
+  </script>
+</body>
+</html>

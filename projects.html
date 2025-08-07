@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects - Damian Michael</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      background: #0c0c0c;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+    }
+
+    header, footer {
+      background-color: #111;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 0;
+    }
+
+    nav a {
+      color: gold;
+      text-decoration: none;
+    }
+
+    nav a.active, nav a:hover {
+      text-decoration: underline;
+    }
+
+    .projects-section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .project-card {
+      background: #1e1e1e;
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .project-card i {
+      font-size: 40px;
+      color: gold;
+      margin-bottom: 15px;
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+      color: gold;
+    }
+
+    .project-card p {
+      font-size: 1rem;
+      color: #ccc;
+    }
+
+    footer p {
+      margin-top: 40px;
+    }
+
+    .projects-title {
+      text-align: center;
+      color: gold;
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1></h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+      </ul>
+    <h2 class="projects-title"></h2>
+    </nav>
+  </header>
+
+  <section class="projects-section">
+    <h2 class="projects-title">Completed & Active Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <i class="fas fa-laptop-code"></i>
+        <h3>Design Projects</h3>
+        <p>35+ website UI/UX and responsive design projects delivered with modern aesthetics and functionality.</p>
+      </div>
+      <div class="project-card">
+        <i class="fas fa-users"></i>
+        <h3>Customer-Based Systems</h3>
+        <p>20+ hotel booking, airdrop portals, and eCommerce systems tailored for customer use.</p>
+      </div>
+      <div class="project-card">
+        <i class="fas fa-handshake"></i>
+        <h3>Client-Based Solutions</h3>
+        <p>40+ customized software solutions for businesses, including dashboards, API integration & CRM.</p>
+      </div>
+      <div class="project-card">
+        <i class="fas fa-star"></i>
+        <h3>Total Reviews</h3>
+        <p>100+ verified positive reviews from satisfied clients across multiple platforms and portfolios.</p>
+      </div>
+      <div class="project-card">
+        <i class="fas fa-spinner fa-spin"></i>
+        <h3>Ongoing Projects</h3>
+        <p>Currently working on 7 active projects including web3 systems, automation tools, and mobile apps.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; dmtechsolutions 2025</p>
+  </footer>
+</body>
+</html>
+
+<!-- no text copying -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>No Copy Website</title>
+  <style>
+    body {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+    img {
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;">
+  <!-- <h1>This content is protected</h1>
+  <p>Copying is disabled on this page.</p>
+  <img src="your-image.jpg" ondragstart="return false;" alt="Protected Image"> -->
+
+  <script>
+    document.addEventListener("contextmenu", e => e.preventDefault());
+    document.addEventListener("keydown", e => {
+      if (e.ctrlKey && ['u', 'c', 's', 'p'].includes(e.key.toLowerCase())) {
+        e.preventDefault();
+      }
+    });
+  </script>
+</body>
+</html>
